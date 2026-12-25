@@ -1,0 +1,6 @@
+# Versiones de integraciones verificadas con Python 3.12.
+langchain-core==1.9.6
+langchain-openai==1.8.11
+langchain-anthropic==1.9.3
+pydantic==2.14.4
+python-dotenv==1.2.4
